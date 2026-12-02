@@ -1,0 +1,24 @@
+.sellect {
+  display:flex;
+  algin-items:start;
+  &-content {
+    &-item {
+      &-icon {
+      }
+      &-text {
+        text-align:center;
+        width: auto;
+      }
+    }
+    &-item:not(:first-child){
+      position:absolute;
+      top:100%;
+    }
+  }
+  &-btn-icon{
+    transform:rotate(90deg);
+    .sellect.is-opened &{
+        transform:rotate(180deg);
+    }
+  }
+}

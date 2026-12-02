@@ -1,0 +1,15 @@
+.tokenomics {
+  .container {
+    display: flex;
+    flex-direction: row-reverse;
+    ul {
+      padding-left: 32px;
+    }
+    @include mq(phone-small, max) {
+      display: block;
+    }
+    button {
+      margin-block: 24px;
+    }
+  }
+}

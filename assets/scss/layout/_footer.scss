@@ -1,0 +1,80 @@
+// -----------------------------------------------------------------------------
+// This file contains all styles related to the footer of the site/application.
+// -----------------------------------------------------------------------------
+.footer {
+  // .container {
+  //   display: flex;
+  //   justify-content: space-between;
+  // }
+  padding-block: 30px;
+  &-main {
+    display: flex;
+    justify-content: space-around;
+    @include mq(phone-small, max) {
+      display: block;
+    }
+    & * {
+      text-align: center;
+    }
+    .link-title {
+      font-size: 24px;
+    }
+    border-bottom: 1px solid rgba(0, 0, 0, 0.3);
+    padding-bottom: 24px;
+    margin-bottom: 24px;
+  }
+
+  &-info {
+    text-align: center;
+    @include mq(tablet) {
+      width: 400px;
+    }
+    .logo {
+      display: flex;
+      @include mq(phone-small, max) {
+        justify-content: center;
+      }
+      p {
+        font-family: $f-heading;
+        font-size: 34px;
+      }
+    }
+    & p {
+      @include f-t-mid;
+    }
+  }
+  &-down {
+    display: flex;
+    * {
+      text-align: center;
+    }
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    @include mq(phone-small, max) {
+      display: block;
+    }
+    & * {
+      margin: auto;
+    }
+  }
+  &-down-menu {
+    display: flex;
+    list-style: none;
+    @include mq(phone-small, max) {
+      display: grid;
+      grid-template-areas: "privacy terms" "lan lan";
+      .menu-item:first-child {
+        grid-area: privacy;
+      }
+      .menu-item:nth-child(2) {
+        grid-area: terms;
+      }
+      .menu-item:last-child {
+        grid-area: lan;
+      }
+    }
+    @include mq(phone-small) {
+      gap: 24px;
+    }
+  }
+}

@@ -1,0 +1,12 @@
+.update {
+  position: relative;
+  .title {
+    width: fit-content;
+    margin-inline: auto;
+  }
+  &-info-image {
+    position: absolute;
+    top: -350px;
+    left: 0px;
+  }
+}

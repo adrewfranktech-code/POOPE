@@ -1,0 +1,51 @@
+.toilet {
+  padding-bottom: 100px;
+  .container {
+    display: flex;
+    padding-block: 30px;
+    @include mq(phone-small, max) {
+      padding-block: 50px;
+      display: block;
+    }
+  }
+  &-info {
+    @include mq(phone-small) {
+      width: 45%;
+    }
+    align-content: center;
+    &-content {
+      @include f-t-big;
+      line-height: 1.4;
+      margin-block: 24px;
+    }
+    & > div:last-child {
+      display: flex;
+      gap: 24px;
+      @include mq(phone-small, max) {
+        display: block;
+      }
+      button {
+        @include mq(phone-small, max) {
+          width: 80%;
+          margin-inline: auto;
+          margin-block: 12px;
+        }
+      }
+    }
+  }
+  &-picture {
+    picture {
+      position: relative;
+      display: inline-block;
+      width: fit-content;
+      height: fit-content;
+    }
+    &-cloud {
+      position: absolute;
+      bottom: 50px;
+      right: -20px;
+      width: 100px;
+      z-index: -1;
+    }
+  }
+}

@@ -1,0 +1,39 @@
+.btn {
+  cursor: pointer;
+  transition: all 0.3s;
+  background-color: rgba(0, 0, 0, 0);
+}
+.btn:hover {
+  box-shadow: 0px 0px 30px 0px rgba($clr-primary, 0.4);
+}
+.btn:active {
+  box-shadow: 0px 0px 15px 0px rgba($clr-primary, 0.8);
+}
+.area {
+  padding-inline: 32px;
+  padding-block: 12px;
+  border-radius: 1000px;
+  border: 1px solid $clr-primary;
+  display: flex;
+  @include mq(tablet) {
+    width: fit-content;
+  }
+  align-items: center;
+  justify-content: space-evenly;
+  & * {
+    text-overflow: ellipsis;
+  }
+}
+.bg-y-l {
+  background-color: $clr-yellow-light;
+}
+.bg-y-m {
+  background-color: $clr-yellow-mid;
+}
+.bg-y-h {
+  background-color: $clr-yellow-heavy;
+}
+
+.bg-w {
+  background-color: $clr-3;
+}

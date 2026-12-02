@@ -1,0 +1,122 @@
+body {
+  background-color: $clr-yellow-light;
+}
+
+.header {
+  &--sticky {
+    background-color: rgba(255, 255, 255, 0.493);
+  }
+  @include mq(phone-small, max) {
+    padding-inline: 4px;
+  }
+  &.light {
+    $clr-primary: red;
+  }
+  position: fixed;
+  top: 0px;
+  left: 0px;
+  width: 100%;
+  padding-inline: 32px;
+  padding-block: 16px;
+  z-index: 1000;
+  &-menu {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .menu {
+    display: flex;
+    list-style: none;
+    gap: 24px;
+    &-item:not(:last-child) {
+      font-family: $f-text;
+      cursor: pointer;
+      @include mq(phone-small, max) {
+        display: none;
+      }
+    }
+    &-icon {
+      width: 16px;
+      height: 16px;
+    }
+  }
+  &-settings {
+    display: flex;
+    gap: 12px;
+    picture {
+      display: block;
+      height: 20px;
+    }
+    &-theme {
+      border-radius: 50px;
+      border: 2px solid $clr-primary;
+      padding: 12px;
+
+      &.light &_moon {
+        display: none;
+      }
+      &_light {
+        display: none;
+      }
+      &.light &_light {
+        display: inline;
+      }
+    }
+    &-config {
+      &-icon_bag {
+        height: 20px;
+        @include mq(phone-small, max) {
+          display: none;
+          @include element-hidden;
+        }
+      }
+      &_text {
+        @include mq(phone-small, max) {
+          @include element-hidden;
+          display: none;
+        }
+      }
+      &-icon_hamburger {
+        height: 20px;
+        display: none;
+        @include element-hidden;
+        @include mq(phone-small, max) {
+          display: block;
+          @include element-show;
+        }
+      }
+      @include mq(phone-small, max) {
+        padding-inline: 12px !important;
+      }
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-transform: uppercase;
+      padding: 16px 32px 16px 32px;
+    }
+  }
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: $f-heading;
+  font-weight: bold;
+  &-ico {
+    height: 36px;
+    width: 36px;
+  }
+  p {
+    color: $clr-primary;
+    font-size: 34px;
+  }
+}
+
+select {
+  border: 1px solid rgba(0, 0, 0, 0);
+  option {
+    background-image: url("assets/img/flag.png");
+  }
+}

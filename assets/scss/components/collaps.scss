@@ -1,0 +1,36 @@
+.collaps {
+  border: 1px solid rgba($clr-primary, 0.5) !important;
+  background-color: transparent;
+  border-radius: 20px;
+  margin-block: 24px;
+  @include mq(phone-small) {
+    width: 550px;
+  }
+  button {
+    background-color: transparent;
+  }
+}
+
+.accordion {
+  color: #444;
+  cursor: pointer;
+  padding: 18px;
+  width: 100%;
+  border: none;
+  text-align: left;
+  outline: none;
+  font-size: 15px;
+  transition: 0.4s;
+}
+
+.active,
+.accordion:hover {
+  // background-color: rgba($clr-primary, 0.1);
+}
+
+.panel {
+  padding: 0 18px;
+  display: none;
+  // background-color: white;
+  overflow: hidden;
+}

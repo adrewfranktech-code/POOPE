@@ -1,0 +1,14 @@
+.link {
+  &-title {
+    display: inline-block;
+    font-weight: bold;
+    @include f-h;
+    margin-block: 24px;
+  }
+  &-menu {
+    list-style: none;
+    &-item {
+      @include f-t-mid;
+    }
+  }
+}

@@ -1,0 +1,26 @@
+.card {
+  * {
+    line-height: 1.6;
+  }
+  width: fit-content;
+  &-menu {
+    margin-left: 24px;
+  }
+}
+.slide-card {
+  & p:nth-child(2) {
+    font-weight: 600;
+    font-size: 18px;
+    margin-block: 12px;
+  }
+  & p:nth-child(3) {
+    width: 100%;
+    text-overflow: ellipsis;
+    font-weight: 400;
+    font-size: 16px;
+    margin-block: 12px;
+  }
+  button {
+    margin-block: 12px;
+  }
+}

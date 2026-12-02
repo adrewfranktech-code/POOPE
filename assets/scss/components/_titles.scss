@@ -1,0 +1,34 @@
+.title {
+  font-size: $f-hs-big;
+  line-height: 1.4;
+  display: flex;
+  @include mq(phone-small, max) {
+    font-size: $f-hs-big-mq;
+    gap: 24px;
+  }
+  & * {
+    text-align: center;
+  }
+  &-y_l {
+    color: $clr-yellow-light;
+    -webkit-text-stroke: 1px $clr-primary;
+  }
+  font-family: $f-heading;
+  &-y_m {
+    color: $clr-yellow-mid;
+    -webkit-text-stroke: 1px $clr-primary;
+  }
+  &-y_h {
+    color: $clr-yellow-heavy;
+    -webkit-text-stroke: 1px $clr-primary;
+  }
+  &-b_l {
+    color: $clr-primary;
+  }
+  &-b_m {
+    color: $clr-primary;
+  }
+  &-b_h {
+    color: $clr-primary;
+  }
+}
